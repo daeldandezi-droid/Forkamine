@@ -1,36 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://apple.com">
 <plist version="1.0">
 <array>
 	<dict>
 		<key>key</key>
 		<string>default</string>
 		<key>name</key>
-		<string>Dopamine</string>
+		<string>Classic</string>
 		<key>image</key>
 		<string>Background_Green.jpg</string>
 		<key>actionMenuColor</key>
-		<string>723f3f3f</string>
+		<string>66282238</string>
 		<key>windowColor</key>
-		<string>994c4c4c</string>
+		<string>881E1A2A</string>
 		<key>blur</key>
-		<integer>18</integer>
+		<integer>20</integer>
 		<key>titleShadow</key>
-		<false/>
+		<true/>
 	</dict>
 	<dict>
 		<key>key</key>
-		<string>ellekit</string>
+		<string>ios6</string>
+		<key>icon</key>
+		<string>AppIcon_Blue</string>
+		<key>name</key>
+		<string>iOS 6</string>
+		<key>image</key>
+		<string>Background_Blue.jpg</string>
+		<key>actionMenuColor</key>
+		<string>55183558</string>
+		<key>windowColor</key>
+		<string>7710223A</string>
+		<key>blur</key>
+		<integer>12</integer>
+		<key>titleShadow</key>
+		<true/>
+	</dict>
+	<dict>
+		<key>key</key>
+		<string>yellow</string>
 		<key>icon</key>
 		<string>AppIcon_ElleKit</string>
 		<key>name</key>
-		<string>ElleKit</string>
+		<string>Yellow</string>
 		<key>image</key>
 		<string>Background_ElleKit.jpg</string>
 		<key>actionMenuColor</key>
-		<string>3F610C71</string>
+		<string>664A3808</string>
 		<key>windowColor</key>
-		<string>6009040A</string>
+		<string>88332605</string>
 		<key>blur</key>
 		<integer>18</integer>
 		<key>titleShadow</key>
@@ -38,29 +56,11 @@
 	</dict>
 	<dict>
 		<key>key</key>
-		<string>blue</string>
-		<key>icon</key>
-		<string>AppIcon_Blue</string>
-		<key>name</key>
-		<string>Deep Blue Sky</string>
-		<key>image</key>
-		<string>Background_Blue.jpg</string>
-		<key>actionMenuColor</key>
-		<string>3F0C2571</string>
-		<key>windowColor</key>
-		<string>6004050A</string>
-		<key>blur</key>
-		<integer>40</integer>
-		<key>titleShadow</key>
-		<false/>
-	</dict>
-	<dict>
-		<key>key</key>
 		<string>red</string>
 		<key>icon</key>
 		<string>AppIcon_Red</string>
 		<key>name</key>
-		<string>Blood Sky</string>
+		<string>Red</string>
 		<key>image</key>
 		<string>Background_Red.jpg</string>
 		<key>actionMenuColor</key>
@@ -68,27 +68,27 @@
 		<key>windowColor</key>
 		<string>600A0404</string>
 		<key>blur</key>
-		<integer>25</integer>
+		<integer>22</integer>
 		<key>titleShadow</key>
-		<false/>
+		<true/>
 	</dict>
 	<dict>
 		<key>key</key>
-		<string>purple</string>
+		<string>christmas</string>
 		<key>icon</key>
 		<string>AppIcon_Purple</string>
 		<key>name</key>
-		<string>Desert Dusk</string>
+		<string>Christmas</string>
 		<key>image</key>
 		<string>Background_Purple.jpg</string>
 		<key>actionMenuColor</key>
-		<string>4F150C71</string>
+		<string>66143D22</string>
 		<key>windowColor</key>
-		<string>6008040A</string>
+		<string>883B1016</string>
 		<key>blur</key>
-		<integer>35</integer>
+		<integer>14</integer>
 		<key>titleShadow</key>
-		<false/>
+		<true/>
 	</dict>
 </array>
 </plist>
