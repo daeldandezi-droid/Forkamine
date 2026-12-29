@@ -39,7 +39,7 @@
     self = [super init];
     if (self) {
         self.themes = [[NSMutableArray alloc] init];
-        
+
         NSString *path = [[NSBundle mainBundle] pathForResource:@"Themes" ofType:@"plist"];
         NSArray *themes = [NSArray arrayWithContentsOfFile:path];
         BOOL christmasActive = [self isChristmasSeasonActive];
@@ -50,48 +50,55 @@
                 continue;
             }
             DOTheme *newTheme = [[DOTheme alloc] initWithDictionary:theme];
-[((NSMutableArray *)self.themes) addObject:newTheme];
+            [((NSMutableArray *)self.themes) addObject:newTheme];
+        }
+    }
+    return self;
 }
-}
-return self;
-}
-• (NSArray*)getAvailableThemeKeys
+
+- (NSArray *)getAvailableThemeKeys
 {
-NSMutableArray *keys = [[NSMutableArray alloc] init];
-for (DOTheme *theme in _themes) {
-[keys addObject:theme.key];
+    NSMutableArray *keys = [[NSMutableArray alloc] init];
+    for (DOTheme *theme in _themes) {
+        [keys addObject:theme.key];
+    }
+    return keys;
 }
-return keys;
-}
-• (NSArray*)getAvailableThemeNames
+
+- (NSArray *)getAvailableThemeNames
 {
-NSMutableArray *names = [[NSMutableArray alloc] init];
-for (DOTheme *theme in _themes) {
-[names addObject:theme.name];
+    NSMutableArray *names = [[NSMutableArray alloc] init];
+    for (DOTheme *theme in _themes) {
+        [names addObject:theme.name];
+    }
+    return names;
 }
-return names;
-}
-• (DOTheme*)getThemeForKey:(NSString*)key
+
+- (DOTheme *)getThemeForKey:(NSString *)key
 {
-for (DOTheme *theme in _themes) {
-if ([theme.key isEqualToString:key]) {
-return theme;
+    for (DOTheme *theme in _themes) {
+        if ([theme.key isEqualToString:key]) {
+            return theme;
+        }
+    }
+    return nil;
 }
-}
-return nil;
-}
-• (DOTheme*)enabledTheme
+
+- (DOTheme *)enabledTheme
 {
-id value = [[DOPreferenceManager sharedManager] preferenceValueForKey:@"theme"];
-if (!value)
-return self.themes.firstObject;
-return [self getThemeForKey:value] ?: self.themes.firstObject;
+    id value = [[DOPreferenceManager sharedManager] preferenceValueForKey:@"theme"];
+    if (!value)
+        return self.themes.firstObject;
+    return [self getThemeForKey:value] ?: self.themes.firstObject;
 }
-• (UIColor*)menuColorWithAlpha:(float)alpha
+
+- (UIColor *)menuColorWithAlpha:(float)alpha
 {
-DOTheme *theme = [[DOThemeManager sharedInstance] enabledTheme];UIColor *color = theme.actionMenuColor;
-CGFloat red, green, blue, currentAlpha;
-[color getRed:&red green:&green blue:&blue alpha:&currentAlpha];
-return [UIColor colorWithRed:red green:green blue:blue alpha:currentAlpha * alpha];
+    DOTheme *theme = [[DOThemeManager sharedInstance] enabledTheme];
+    UIColor *color = theme.actionMenuColor;
+    CGFloat red, green, blue, currentAlpha;
+    [color getRed:&red green:&green blue:&blue alpha:&currentAlpha];
+    return [UIColor colorWithRed:red green:green blue:blue alpha:currentAlpha * alpha];
 }
+
 @end
