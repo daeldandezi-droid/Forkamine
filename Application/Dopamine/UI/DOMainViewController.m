@@ -279,6 +279,7 @@
 
 -(void)setupUpdateAvailable:(BOOL)environmentUpdate
 {
+    return; // Updates disabled
     if (self.jailbreakBtn.didExpand)
         return;
 
